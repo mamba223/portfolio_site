@@ -46,6 +46,8 @@ em{color:var(--bright-blue)}
 .role{font-weight:500;font-size:clamp(1.65rem,2.5vw,2.2rem);letter-spacing:-.04em;line-height:1.3}
 em{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.035em;font-size:1.07em}
 .lede{max-width:555px;font-size:clamp(1.07rem,1.34vw,1.2rem);line-height:1.65;margin:22px 0 32px;color:var(--muted)}
+.lede p+p{margin-top:12px}
+.lede strong{font-weight:600;color:var(--blue)}
 .actions{gap:13px}
 .btn,.text-link,.external{justify-content:center;gap:10px}
 .btn{min-height:49px;padding:11px 21px;border:1px solid #bfd0e0;border-radius:9px;white-space:nowrap}
@@ -111,6 +113,11 @@ h3{font-size:1.42rem;letter-spacing:-.032em}
 dl div{display:flex;justify-content:space-between;border-top:1px solid var(--line);gap:10px;padding:10px 0}
 dd{color:var(--muted)}
 footer{background:#102942;color:white;padding-bottom:32px}
+.contact-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:8%;align-items:start}
+.interests h3{color:var(--sky);font-size:1.2rem;margin:6px 0 14px}
+.interests ul{padding-left:1.2rem}
+.interests li{padding:4px 0 4px 4px}
+.interests li::marker{color:var(--sky)}
 footer p{margin:20px 0;max-width:550px;font-size:1.13rem;color:#d3e6f9}
 .email{gap:10px;flex-wrap:wrap}
 .email a{font-size:clamp(1.5rem,3vw,2.3rem);letter-spacing:-.04em;color:var(--sky)}
@@ -144,6 +151,7 @@ dialog::backdrop{background:#051629a6;backdrop-filter:blur(4px)}
   .tools{gap:16px}
 }
 @media(max-width:900px){
+  .contact-grid{grid-template-columns:1fr;gap:28px}
   #collection{grid-template-columns:repeat(2,minmax(0,1fr))}
   .intro{padding-block:55px}
   .split{grid-template-columns:1fr;gap:32px}
