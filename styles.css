@@ -54,7 +54,7 @@ em{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.
 .socials{gap:15px;margin-left:8px}
 .socials a{display:grid;place-items:center;width:30px;height:42px;font-size:1.2rem}
 .portrait{position:relative;display:grid;place-items:center;isolation:isolate}
-.portrait:before{content:"";position:absolute;width:190%;height:176%;background:url(assets/contours.svg) center/100% 100% no-repeat;z-index:-1;left:-33%;pointer-events:none}
+.portrait:before{content:"";position:absolute;width:190%;height:176%;background:url(assets/contours.svg?v=4529e42) center/100% 100% no-repeat;z-index:-1;left:-33%;pointer-events:none}
 .portrait img{width:min(26vw,354px);height:auto;border-radius:50%;box-shadow:0 0 0 9px var(--paper),0 0 0 10px #97cffa,0 14px 36px #12396315}
 .section,footer{padding:70px 0;border-top:1px solid var(--line)}
 #projects{padding-top:54px}

@@ -22,6 +22,8 @@ Open [index.html](index.html) locally. There is no build step, package installat
 
 ## Files for static hosting
 
+When publishing a change to scripts, styles or illustrations, replace the current `?v=4529e42` suffix in `index.html`, `styles.css` and `app.js` with a new shared version, such as `?v=20261229`. This gives returning browsers fresh asset URLs. Keep the filenames on disk unchanged.
+
 Use `index.html`, `styles.css`, `app.js`, `projects.js`, `links.js`, `mark.svg`, the résumé PDF, the seven SVGs directly in `assets/` and `assets/images/Professional_headshot.jpeg`. Preserve the directories and filename capitalization. The older illustration files in `assets/images/` are unreferenced.
 
 The preview uses the portfolio’s previously saved headshot, résumé and professional background. The GitHub profile uses the username from the portfolio repository. No external services, tracking scripts or fonts load on page view.

@@ -42,7 +42,7 @@ function tags(stack) {
 function card(p) {
   const buttons = projectLinks(p);
   return `<article class="project">
-    ${archive ? '' : `<div class="cover"><img src="assets/${p.id}.svg" alt="" width="600" height="318"></div>`}
+    ${archive ? '' : `<div class="cover"><img src="assets/${p.id}.svg?v=4529e42" alt="" width="600" height="318"></div>`}
     <div class="body">
       <div class="category">${safe(p.area)}</div>
       <h3><a href="#project/${p.id}">${safe(p.title)}${icon('up')}</a></h3>
