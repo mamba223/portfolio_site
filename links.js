@@ -26,7 +26,6 @@ const links = {
   'trackr': { repo: '', demo: '' },
   'hair-try-on': { repo: '', demo: '' },
   'age-study': { repo: '', demo: '' },
-  'birthday-broadcast': { repo: '', demo: '' },
   'weather': { repo: '', demo: '' },
   'novacalc': { repo: '', demo: '' },
   'online-shop': { repo: '', demo: '' },

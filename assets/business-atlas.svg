@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 318" preserveAspectRatio="none">
 <defs>
 <linearGradient id="base" x2=".88" y2="1"><stop stop-color="#cee4f1"/><stop offset="1" stop-color="#81b4d7"/></linearGradient>
-<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" opacity=".23" fill="#42746e"/></pattern>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" opacity=".23" fill="#386aa5"/></pattern>
 <filter id="shadow" x="-60%" y="-60%" width="225%" height="225%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-opacity=".17" flood-color="#151933"/></filter></defs>
 <rect width="600" height="318" fill="url(#base)"/><rect width="600" height="318" fill="url(#grid)"/>
 <g transform="translate(300 159) rotate(-20)" stroke="#a1d9fa" stroke-width="1.3">

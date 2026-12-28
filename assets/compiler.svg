@@ -7,7 +7,7 @@
 <g transform="translate(97 39)" filter="url(#shadow)">
 <rect width="406" height="241" rx="14" fill="#1b203a" stroke="#555979" stroke-width="2"/>
 <path stroke="#39405a" d="M0 44H406"/>
-<circle fill="#f68b8b" cx="23" cy="22" r="5"/><circle fill="#ffc979" cx="41" cy="22" r="5"/><circle fill="#7fd3b5" cx="59" cy="22" r="5"/>
+<circle fill="#f68b8b" cx="23" cy="22" r="5"/><circle fill="#ffc979" cx="41" cy="22" r="5"/><circle fill="#7fc8ff" cx="59" cy="22" r="5"/>
 <g font-family="Consolas,monospace" font-size="19" fill="#eef0ff">
 <text x="203" y="28" text-anchor="middle" font-size="16" fill="#c3c6df">compiler.py</text>
 <text x="22" y="84" fill="#8790ad">1</text><text x="22" y="117" fill="#8790ad">2</text>
@@ -15,5 +15,5 @@
 <text x="53" y="117"><tspan fill="#89c3ff">print</tspan>(x)</text>
 <rect x="16" y="146" width="374" height="76" rx="7" fill="#10162c"/>
 <text x="34" y="174" fill="#94a4ce" font-size="15">C++17  /  optimized</text>
-<text x="34" y="204" fill="#94ecce">std::int64_t v0 = 14;</text></g></g>
+<text x="34" y="204" fill="#98d9ff">std::int64_t v0 = 14;</text></g></g>
 </svg>

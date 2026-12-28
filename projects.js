@@ -158,12 +158,6 @@ const projects = [
     'The service checks for one face, aligns the portrait and processes uploads in memory. I wrote an HRFAE adapter and tested the workflow with a substitute model. Real age generation remains unverified, and the evaluation is private.'
   ],
   [
-    'birthday-broadcast', 'The Birthday Broadcast', 'Applications', 'Creative development',
-    'JavaScript, Canvas, Web Audio, HTML, CSS',
-    'Created an interactive broadcast that moves from a race to a news bulletin, a live call and a highlight reel.',
-    'I coordinated audio cues, video playback and animated overlays with a browser-based player. The viewer can interact with individual segments, and the transitions respect reduced-motion preferences.'
-  ],
-  [
     'weather', 'Global Weather Dashboard', 'Applications', 'Personal project',
     'JavaScript, Open-Meteo, CSS, HTML, LocalStorage',
     'Combined hourly and weekly forecasts with air quality and UV readings for any saved city.',
