@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 318" preserveAspectRatio="none">
+<defs>
+<linearGradient id="base" x2=".88" y2="1"><stop stop-color="#ffe5ca"/><stop offset="1" stop-color="#e7ac92"/></linearGradient>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" opacity=".23" fill="#42746e"/></pattern>
+<filter id="shadow" x="-60%" y="-60%" width="225%" height="225%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-opacity=".17" flood-color="#151933"/></filter></defs>
+<rect width="600" height="318" fill="url(#base)"/><rect width="600" height="318" fill="url(#grid)"/>
+<g filter="url(#shadow)"><rect x="114" y="45" width="372" height="228" rx="14" fill="#fffaf3"/>
+<rect x="146" y="73" width="150" height="12" rx="6" fill="#5b3c31"/>
+<g transform="translate(147 113)"><rect width="31" height="31" rx="8" fill="#dd8568"/><path d="m9 15 5 5 9-10" fill="none" stroke="#fff" stroke-width="3"/><rect x="52" y="7" width="145" height="6" fill="#977469" rx="3"/><rect x="52" y="19" width="90" height="5" fill="#e0cdc3" rx="3"/><circle cx="282" cy="15" r="16" fill="#dd8568"/><circle cx="282" cy="11" r="5" fill="#fff"/><path fill="white" d="M273 24a9 7 0 0 1 18 0Z"/></g><g transform="translate(147 161)"><rect width="31" height="31" rx="8" fill="#e2a43c"/><path d="m9 15 5 5 9-10" fill="none" stroke="#fff" stroke-width="3"/><rect x="52" y="7" width="125" height="6" fill="#977469" rx="3"/><rect x="52" y="19" width="90" height="5" fill="#e0cdc3" rx="3"/><circle cx="282" cy="15" r="16" fill="#e2a43c"/><circle cx="282" cy="11" r="5" fill="#fff"/><path fill="white" d="M273 24a9 7 0 0 1 18 0Z"/></g><g transform="translate(147 209)"><rect width="31" height="31" rx="8" fill="#258f7f"/><path d="m9 15 5 5 9-10" fill="none" stroke="#fff" stroke-width="3"/><rect x="52" y="7" width="105" height="6" fill="#977469" rx="3"/><rect x="52" y="19" width="90" height="5" fill="#e0cdc3" rx="3"/><circle cx="282" cy="15" r="16" fill="#258f7f"/><circle cx="282" cy="11" r="5" fill="#fff"/><path fill="white" d="M273 24a9 7 0 0 1 18 0Z"/></g></g>
+</svg>

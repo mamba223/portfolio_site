@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 318" preserveAspectRatio="none">
+<defs>
+<linearGradient id="base" x2=".88" y2="1"><stop stop-color="#cbd1f6"/><stop offset="1" stop-color="#a097df"/></linearGradient>
+<pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" opacity=".23" fill="#585a9b"/></pattern>
+<filter id="shadow" x="-60%" y="-60%" width="225%" height="225%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-opacity=".17" flood-color="#151933"/></filter></defs>
+<rect width="600" height="318" fill="url(#base)"/><rect width="600" height="318" fill="url(#grid)"/>
+<g transform="translate(97 39)" filter="url(#shadow)">
+<rect width="406" height="241" rx="14" fill="#1b203a" stroke="#555979" stroke-width="2"/>
+<path stroke="#39405a" d="M0 44H406"/>
+<circle fill="#f68b8b" cx="23" cy="22" r="5"/><circle fill="#ffc979" cx="41" cy="22" r="5"/><circle fill="#7fd3b5" cx="59" cy="22" r="5"/>
+<g font-family="Consolas,monospace" font-size="19" fill="#eef0ff">
+<text x="203" y="28" text-anchor="middle" font-size="16" fill="#c3c6df">compiler.py</text>
+<text x="22" y="84" fill="#8790ad">1</text><text x="22" y="117" fill="#8790ad">2</text>
+<text x="53" y="84">x: <tspan fill="#c8a3fc">int</tspan> = <tspan fill="#fdb681">2</tspan> + <tspan fill="#fdb681">3</tspan> * <tspan fill="#fdb681">4</tspan></text>
+<text x="53" y="117"><tspan fill="#89c3ff">print</tspan>(x)</text>
+<rect x="16" y="146" width="374" height="76" rx="7" fill="#10162c"/>
+<text x="34" y="174" fill="#94a4ce" font-size="15">C++17  /  optimized</text>
+<text x="34" y="204" fill="#94ecce">std::int64_t v0 = 14;</text></g></g>
+</svg>

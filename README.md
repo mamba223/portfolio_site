@@ -1,46 +1,27 @@
-# Software & Systems Engineering Portfolio
+# Masiko Mamba’s portfolio
 
-A modern, responsive, high-performance portfolio website built with semantic HTML5, modern vanilla CSS, and vanilla JavaScript. Features a dark engineering-grade aesthetic, rich interactive project directory, live search & filtering, modal details, and accessible design.
+Open [index.html](index.html) locally. There is no build step, package installation or API key. To preview over HTTP from this folder, run `python -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/.
 
-## Features
+## Add a repository or demo
 
-- **Engineering Aesthetic**: Clean dark mode inspired by developer tools and systems interfaces.
-- **Projects Showcase**: Detailed project directory covering distributed systems, AI/ML pipelines, full-stack applications, and utilities.
-- **Live Search & Filter**: Real-time filtering by category (Systems, AI/ML, Full-Stack, Tools) and search keywords.
-- **Responsive & Accessible**: Optimized for mobile, tablet, and desktop viewports with accessible markup and keyboard navigation.
-- **Fast & Lightweight**: Pure HTML, CSS, and JS with zero framework overhead.
+1. Open [links.js](links.js) and find the entry for the project. The IDs match [projects.js](projects.js).
+2. Paste a public HTTPS URL between the quotes after `repo` or `demo`. For example, the compiler entry could look like this.
 
-## Project Structure
-
-```text
-├── index.html           # Main portfolio HTML structure
-├── styles.css           # Core design system, layout, and component styles
-├── app.js               # Interactive features (search, filter, mobile navigation)
-├── assets/
-│   └── images/          # Screenshots, UI mockups, and SVG previews
-└── README.md            # Project documentation
-```
-
-## Getting Started
-
-To run the site locally:
-
-1. Clone this repository:
-   ```bash
-   git clone <repository-url>
-   cd portfolio-site
+   ```js
+   'compiler': { repo: 'https://github.com/owner/project', demo: '' },
    ```
 
-2. Open `index.html` in your browser:
-   - Double click `index.html`, or
-   - Use a local dev server (e.g. VS Code Live Server, `npx serve`, or `python -m http.server 3000`).
+3. Save and reload. Links appear on both the card and detail view. Empty fields stay hidden. Before using a link in an application, test it while signed out. Keep work repositories, evaluation models and personal media private unless cleared for sharing.
 
-## Deployment
+## Tailor an application
 
-Deployable to any static hosting provider:
-- **GitHub Pages**: Push to `main` and enable GitHub Pages under repository settings (`Settings -> Pages -> Deploy from branch`).
-- **Vercel / Netlify / Cloudflare Pages**: Connect your GitHub repository and set the publish directory to `/`.
+- Each project has a short summary, a stack and technical notes in [projects.js](projects.js). The first six entries appear on the homepage. Reorder those six freely. To feature a different project, supply an illustration in `assets/<id>.svg` with a 600 by 318 viewBox. The original six illustrations are conceptual.
+- After hosting, open a project and copy the address bar URL to share just that project. The fragment for the compiler is `#project/compiler`. A local file path only works on your computer.
+- The name, availability, profile links, experience, education and contact information are in [index.html](index.html). Update the email in the visible text and the mailto link together. Replace the résumé PDF under the same filename to update both buttons.
+- Verify dates, current roles, public contact details and project claims before sharing. The résumé includes a phone number. SPTC user counts differ between previous versions, so the website omits that number.
 
-## License
+## Files for static hosting
 
-MIT License. Feel free to customize and adapt for your own portfolio.
+Use `index.html`, `styles.css`, `app.js`, `projects.js`, `links.js`, `mark.svg`, the résumé PDF, the seven SVGs directly in `assets/` and `assets/images/Professional_headshot.jpeg`. Preserve the directories and filename capitalization. The older illustration files in `assets/images/` are unreferenced.
+
+The preview uses the portfolio’s previously saved headshot, résumé and professional background. The GitHub profile uses the username from the portfolio repository. No external services, tracking scripts or fonts load on page view.
